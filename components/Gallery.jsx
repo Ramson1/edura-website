@@ -8,7 +8,19 @@ import { RiCloseLargeLine, RiArrowLeftSLine, RiArrowRightSLine } from "react-ico
 // Gallery grid with show-more + custom lightbox (no extra deps).
 export default function Gallery() {
   const { settings } = useSettings();
-  const images = settings?.galleryContent || [];
+  const seededGallery = [
+    { image: "/site/images/Teacher_leading_classroom_discus…_33f20022.jpg", content: "Classroom learning moment" },
+    { image: "/site/images/Student_reading_hardcover_book_5cc1493f.jpg", content: "Reading corner intimacy" },
+    { image: "/site/images/Students_solving_math_equations_…_0007d6a5.jpg", content: "Mathematics discovery" },
+    { image: "/site/images/Students_painting_abstract_canvases_336b2aae.jpg", content: "Creative art expression" },
+    { image: "/site/images/Students_sprinting_on_sports_field_53869184.jpg", content: "Sports & PE" },
+    { image: "/site/images/Students_rehearsing_in_music_con…_1201d9ed.jpg", content: "Music & performance" },
+    { image: "/site/images/Students_observing_chemistry_dem…_dd0b0371.jpg", content: "Science experiment wonder" },
+    { image: "/site/images/Graduates_at_prestigious_ceremony_d56198b3.jpg", content: "Graduation celebration" },
+  ];
+  const images = (settings?.galleryContent && settings.galleryContent.length)
+    ? settings.galleryContent
+    : seededGallery;
   const [showMore, setShowMore] = useState(false);
   const [open, setOpen] = useState(-1); // lightbox index, -1 = closed
 
