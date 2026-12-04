@@ -59,7 +59,7 @@ export default function Navbar() {
           <span className="font-extrabold text-brand text-lg leading-tight">
             EDURA
             <span className="block text-[10px] font-semibold text-gray-500 tracking-wide">
-              EDURA
+              Crèche • Pre-School • Primary
             </span>
           </span>
         </Link>

@@ -9,12 +9,12 @@ import { RiBuildingLine } from "react-icons/ri";
 export default function Facilities() {
   const { settings } = useSettings();
   const seededFacilities = [
-    { image: "/site/images/Students_collaborating_on_engine…_08df6055.jpg", heading: "Innovation Workroom", content: "Cutting-edge STEM maker space with 3D printers, robotics and laser cutters." },
-    { image: "/site/images/Students_researching_in_school_l…_4b625521.jpg", heading: "Library & Learning Commons", content: "Double-height atrium with designer study pods and acoustic wood paneling." },
-    { image: "/site/images/Sports_complex_with_football_pitch_77be622d.jpg", heading: "Sports & Playground", content: "FIFA-standard turf pitch, Olympic track and shaded playground." },
-    { image: "/site/images/Students_painting_in_art_studio_4ae7d7c8.jpg", heading: "Art & Creative Studio", content: "Professional drafting tables, pottery wheels and gallery-style displays." },
-    { image: "/site/images/Students_learning_coding_in_labo…_01fc9b7e.jpg", heading: "ICT / Computer Lab", content: "Latest iMacs, smartboards and ergonomic workstations." },
-    { image: "/site/images/Students_conducting_chemistry_ex…_0e3f558b.jpg", heading: "Science Laboratory", content: "University-grade chemistry lab with fume hoods and digital microscopes." },
+    { image: "/site/images/facility-1.jpg", heading: "Innovation Workroom", content: "Cutting-edge STEM maker space with 3D printers, robotics and laser cutters." },
+    { image: "/site/images/facility-2.jpg", heading: "Library & Learning Commons", content: "Double-height atrium with designer study pods and acoustic wood paneling." },
+    { image: "/site/images/facility-3.jpg", heading: "Sports & Playground", content: "FIFA-standard turf pitch, Olympic track and shaded playground." },
+    { image: "/site/images/facility-4.jpg", heading: "Art & Creative Studio", content: "Professional drafting tables, pottery wheels and gallery-style displays." },
+    { image: "/site/images/facility-5.jpg", heading: "ICT / Computer Lab", content: "Latest iMacs, smartboards and ergonomic workstations." },
+    { image: "/site/images/facility-6.jpg", heading: "Science Laboratory", content: "University-grade chemistry lab with fume hoods and digital microscopes." },
   ];
   const facilities = (settings?.facilitiesContent && settings.facilitiesContent.length)
     ? settings.facilitiesContent

@@ -9,10 +9,10 @@ import { RiDoubleQuotesL } from "react-icons/ri";
 export default function Testimonials() {
   const { settings } = useSettings();
   const seededTestimonials = [
-    { image: "/site/images/Parent_posing_for_executive_port…_9a3d6cfa.jpg", text: "EDURA has given my child a world-class foundation. The facilities and care are unmatched in Nigeria." },
-    { image: "/site/images/Educator_in_professional_portrait_94cee669.jpg", text: "Every day I see children discover their potential. EDURA is where excellence meets warmth." },
-    { image: "/site/images/Graduate_posing_in_smart_attire_7da00719.jpg", text: "I love coming to school every day. The teachers make learning fun and exciting." },
-    { image: "/site/images/Grandparent_wearing_traditional_…_46226987.jpg", text: "The values instilled here will stay with our children for life." },
+    { image: "/site/images/testimonial-1.jpg", text: "EDURA has given my child a world-class foundation. The facilities and care are unmatched in Nigeria." },
+    { image: "/site/images/testimonial-2.jpg", text: "Every day I see children discover their potential. EDURA is where excellence meets warmth." },
+    { image: "/site/images/testimonial-3.jpg", text: "I love coming to school every day. The teachers make learning fun and exciting." },
+    { image: "/site/images/testimonial-4.jpg", text: "The values instilled here will stay with our children for life." },
   ];
   const items = (settings?.testimonialContent && settings.testimonialContent.length)
     ? settings.testimonialContent

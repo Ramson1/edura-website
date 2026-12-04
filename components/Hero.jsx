@@ -12,9 +12,9 @@ export default function Hero() {
   const slides = (settings?.heroContent && settings.heroContent.length)
     ? settings.heroContent
     : [
-        { image: "/site/images/Students_arriving_at_private_school_45d7e5e6.jpg", heading: "EDURA", content: "A nurturing, values-driven education where every child is known, loved and equipped to excel." },
-        { image: "/site/images/Children_learning_in_modern_clas…_49ff5d76.jpg", heading: "Discover & Grow", content: "Hands-on learning in world-class facilities." },
-        { image: "/site/images/Students_studying_in_modern_library_51497766.jpg", heading: "Love of Reading", content: "A library that inspires lifelong curiosity." },
+        { image: "/site/images/hero-1.jpg", heading: "EDURA", content: "A nurturing, values-driven education where every child is known, loved and equipped to excel." },
+        { image: "/site/images/hero-2.jpg", heading: "Discover & Grow", content: "Hands-on learning in world-class facilities." },
+        { image: "/site/images/hero-3.jpg", heading: "Love of Reading", content: "A library that inspires lifelong curiosity." },
       ];
   const [idx, setIdx] = useState(0);
   const studentPortal = process.env.NEXT_PUBLIC_STUDENT_PORTAL_URL;
